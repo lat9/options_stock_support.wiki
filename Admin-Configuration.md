@@ -29,3 +29,13 @@ Once you've installed _POSM_, you can customize the options' stock manager using
 | View All: Maximum Products/Page | Identify the maximum number of products to view per page in the "View All" processing (default: 20). If your store includes a "large" number of products and/or variants that are _POSM_-managed, setting this value to a large number could result in the message `You don't have permission to access /YOUR_ADMIN/products_options_stock_view_all.php on this server.`. | v2.0.1 |
 | Shopping Cart: Display Model Numbers? | Should the shopping_cart page display a product's model-number? If you choose `true`, a product's model number is appended to its name for the display, e.g. "Product Name [model]", if the model-number is not empty. | v4.0.0 |
 | Enable debug? | Controls whether (true) or not (false) the store-side processing should create debug-log files for problem-determination. If enabled, the processing will write records to a myDEBUG-POSM-*.log file, present in your store's /logs directory. (Default: false) | &nbsp; |
+
+If you've also installed the [Price/Weight](https://vinosdefrutastropicales.com/index.php?main_page=product_info&cPath=2_7&products_id=60) extension to `POSM`, some additional configuration settings are added:
+
+| Field Name | Field Description |
+| ---- | ---- |
+| Price/Weight Extension: Version &amp; Release Date | Displays the version and release date associated with the extension. |
+| Price/Weight: Display Price? | Choose whether or not the _POSM_ dependent-attributes processing should include the option-combinations' prices when displaying the information for the final, selectable attribute. (Default: true). |
+| Price/Weight: Display Weight? | Choose how the _POSM_ dependent-attributes processing should handle the option-combinations' weights when displaying the information for the final, selectable attribute. You can choose from `Always` (the default), `Never` or `Non-Zero Only` (displays the weight only if it's not zero). |
+| Price/Weight: Product's Base Price CSS Selector | Identify the CSS selector value that wraps the product's base-price when displaying the product's information page. For the built-in Zen Cart templates, use `#productPrices`; for the Bootstrap template, use `.productPriceTopPrice, .productPriceBottomPrice`. Default: `#productPrices`. |
+| Price/Weight: Admin Price Field Width | Enter the value to use for the CSS `width` of the &quot;Price&quot; input fields displayed by the _Catalog :: Options' Stock Manager_ and _Catalog :: Options' Stock &mdash; View All_ tools.  Default (auto). |
