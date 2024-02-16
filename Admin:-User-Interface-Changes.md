@@ -7,7 +7,7 @@ The _Products' Options' Stock Manager (POSM)_ makes changes to some of the exist
 - [Tools :: POSM: Find Duplicate Models](#tools--posm-find-duplicate-models)
 - [Extras :: Convert SBA to POSM](#extras--convert-sba-to-posm)
 
-Starting with v2.2.0 of _POSM_, there are also [DbIo](Database-I-O-Manager-Reports) additions to aid in your store's options-stock management. 
+Starting with v2.2.0 of _POSM_, there are also [DbIo](Database-IO-Manager-Reports) additions to aid in your store's options-stock management. 
 
 ## Catalog :: Categories / Products
 
