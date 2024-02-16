@@ -1,4 +1,4 @@
-Once you've installed _POSM_, you can customize the options' stock manager using these settings available in _Configuration->Options' Stock Manager_:
+Once you've installed _POSM_, you can customize the options' stock manager using these settings available in _Configuration :: Options' Stock Manager_:
 
 | Field Name | Field Description | Added |
 | ---- | ---- | ---- |
