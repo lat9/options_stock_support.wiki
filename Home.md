@@ -8,8 +8,8 @@ The majority of the plugin's documentation can be found here to reduce the overa
 
 - [Storefront Changes](Storefront-Interface-Changes)
 - Admin Interfaces
-  - [Changes and Additions](Admin:-User-Interface-Changes)
-  - [Configuration Settings](Admin:-Configuration-::-Options'-Stock-Manager)
+  - [Changes and Additions](Admin-User-Interface-Changes)
+  - [Configuration Settings](Admin-Configuration-::-Options'-Stock-Manager)
   - [DbIo Integration](Database-IO-Manager-Reports)
 - [Notifications Issued](POSM-Notifications-Issued) 
 
