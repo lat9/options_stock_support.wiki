@@ -6,10 +6,15 @@ if you are upgrading a POSM installation from a version prior to v4.4.0, click [
 
 The majority of the plugin's documentation can be found here to reduce the overall size of the distribution zip-file.  Choose from one of the following links:
 
-- [Storefront Changes](Storefront-Interface-Changes)
+- Storefront Changes
+  - [POSM](Storefront-Interface-Changes)
+  - [POSM-PW](POSM‐PW-Storefront-Display)
 - Admin Interfaces
-  - [Changes and Additions](Admin-User-Interface-Changes)
-  - [Configuration Settings](Admin-Configuration)
-  - [DbIo Integration](Database-IO-Manager-Reports)
+  - Products' Options' Stock Manager
+    - [Changes and Additions](Admin-User-Interface-Changes)
+    - [Configuration Settings](Admin-Configuration)
+    - [DbIo Integration](Database-IO-Manager-Reports)
+  - Product's Options Stock - Price/Weight Extension
+    - [Admin Page Layout Changes](POSM‐PW-Admin-Page-Layout-Changes)
 - [Notifications Issued](POSM-Notifications-Issued) 
 
