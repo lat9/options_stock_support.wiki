@@ -2,7 +2,7 @@ Welcome to the support area for the _Products' Options' Stock Manager_ plugin fr
 
 Current Versions
 - Products' Options' Stock Manager: v4.5.0, released 2024-02-10.
-- Products' Options' Stock Manager — Price/Weight: v2.2.0, released 2022-12-01.
+- Products' Options' Stock Manager — Price/Weight: v2.3.0, released 2024-02-19.
 
 If you are upgrading a POSM installation from a version prior to v4.4.0, click [here](Release‐Specific-Upgrade-Notes) for additional instructions.
 
