@@ -6,7 +6,7 @@ Current Versions
 
 If you are upgrading a POSM installation from a version prior to v4.4.0, click [here](Release‐Specific-Upgrade-Notes) for additional instructions.
 
-POSM v5.0.0 (and later) will be distributed as a Zen Cart [encapsulated plugin](https://docs.zen-cart.com/dev/plugins/encapsulated_plugins/). While the plugin's _initial installation_ (and future updates) will be easy, updating from a pre-v5.0.0 version will require the previous version's files to be removed from your site. Additionally, depending on your Zen Cart version, there _might_ be some _**core-file changes**_ required for storefront operation. Click [here](Release‐Specific-Upgrade-Notes) for additional instructions.
+POSM v5.0.0 (and later) will be distributed as a Zen Cart [encapsulated plugin](https://docs.zen-cart.com/dev/plugins/encapsulated_plugins/). While the plugin's _initial installation_ (and future updates) will be easy, updating from a pre-v5.0.0 version will require the previous version's files to be removed from your site. Additionally, depending on your Zen Cart version, there _might_ be some _**core-file changes**_ required for storefront operation. Click [here](Release‐Specific-Upgrade-Notes#updating-posm-to-v500-and-later) for additional instructions.
 
 The majority of the plugin's documentation can be found here to reduce the overall size of the distribution zip-file.  Choose from one of the following links:
 
