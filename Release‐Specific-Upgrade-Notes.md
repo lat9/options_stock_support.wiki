@@ -34,5 +34,5 @@ This file, updated in the Zen Cart 2.0.1 base via [this PR](https://github.com/z
 #### `/includes/classes/initSystem.php`
 This file, updated in the release _following_ Zen Cart 2.0.1 via [this PR](https://github.com/zencart/zencart/pull/6480) corrects the storefront auto-load of an _encapsulated_ plugin's class files.  If your site runs on Zen Cart 1.5.8a, 2.0.0 or 2.0.1, you can safely replace the file with its [changed version](https://raw.githubusercontent.com/zencart/zencart/master/includes/classes/InitSystem.php).
 
-#### `/includes/classes/ResourceLoaders/CatalogArraysLanguageLoader.php'
+#### `/includes/classes/ResourceLoaders/CatalogArraysLanguageLoader.php`
 This file, updated in the release _following_ Zen Cart 2.0.1 via [this PR](https://github.com/zencart/zencart/pull/6493) enables storefront overrides of an _encapsulated_ plugin's `extra_definitions` language files.  If your site runs on Zen Cart 1.5.8a, 2.0.0 or 2.0.1, you can safely replace the file with its changed version.
