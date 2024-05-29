@@ -20,5 +20,6 @@ The majority of the plugin's documentation can be found here to reduce the overa
     - [DbIo Integration](Database-IO-Manager-Reports)
   - Product's Options Stock - Price/Weight Extension
     - [Admin Page Layout Changes](POSM‐PW-Admin-Page-Layout-Changes)
+- [Overrides Available](Overrides-Available)
 - [Notifications Issued](POSM-Notifications-Issued) 
 
