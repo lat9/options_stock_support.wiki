@@ -8,13 +8,13 @@ The majority of the time, there are no "specific" changes to watch out for when 
 2. *POSM*'s admin tools now use the Bootstrap framework introduced in the Zen Cart 1.5.6 admin.
 3. Updates to support inter-operation with PHP 8.2.
 
-## Updating POSM to v5.0.0 (and later)
+## Upgrading POSM to v5.0.0 (and later)
 
-POSM v5.0.0 (and later) is distributed as a Zen Cart _encapsulated plugin_.  While this change will make plugin updates much easier going forward, the initial update from a POSM version _prior to_ v5.0.0 requires
+POSM v5.0.0 (and later) is distributed as a Zen Cart _encapsulated plugin_.  While this change will make plugin upgrades much easier going forward, the initial upgrade from a POSM version _prior to_ v5.0.0 requires
 1. Removal of a non-encapsulated version's files from your site.
 2. A couple of _**core-file changes**_ if your site is running on Zen Cart v1.5.8a, 2.0.0 or 2.0.1.
 
-_**Note**_: _This update makes no changes_ to either your POSM configuration settings or option-combinations created.
+_**Note**_: _This upgrade makes no changes_ to either your POSM configuration settings or option-combinations created.
 
 ### Removing Non-Encapsulated Version's Files
 These files must be removed prior to installing an _encapsulated_ version, else you will _likely_ experience PHP errors and other unwanted behavior when running your site's admin.
@@ -29,10 +29,13 @@ These files must be removed prior to installing an _encapsulated_ version, else 
 If your site runs on Zen Cart 1.5.8a, 2.0.0 or 2.0.1, there are some core-file changes required for the _encapsulated_ versions of POSM to operate correctly on your storefront.
 
 #### `/ajax.php`
-This file, updated in the Zen Cart 2.0.1 base via [this PR](https://github.com/zencart/zencart/pull/6462) enables an _encapsulated_ plugin to provide additional AJAX handlers. If your site runs on Zen Cart 1.5.8a or 2.0.0, you can safely replace the file with its [Zen Cart 2.0.1 version](https://raw.githubusercontent.com/zencart/zencart/master/ajax.php).
+This file, updated in releases _following_ Zen Cart 2.0.0 via [this PR](https://github.com/zencart/zencart/pull/6462) enables an _encapsulated_ plugin to provide additional AJAX handlers. An additional [PR](https://github.com/zencart/zencart/pull/6462) corrects a potential PHP error. If your site runs on Zen Cart 1.5.8a, 2.0.0 or 2.0.1, you can safely replace the file with its [updated version](https://raw.githubusercontent.com/zencart/zencart/master/ajax.php).
 
 #### `/includes/classes/initSystem.php`
 This file, updated in the release _following_ Zen Cart 2.0.1 via [this PR](https://github.com/zencart/zencart/pull/6480) corrects the storefront auto-load of an _encapsulated_ plugin's class files.  If your site runs on Zen Cart 1.5.8a, 2.0.0 or 2.0.1, you can safely replace the file with its [changed version](https://raw.githubusercontent.com/zencart/zencart/master/includes/classes/InitSystem.php).
 
 #### `/includes/classes/ResourceLoaders/CatalogArraysLanguageLoader.php`
-This file, updated in the release _following_ Zen Cart 2.0.1 via [this PR](https://github.com/zencart/zencart/pull/6493) enables storefront overrides of an _encapsulated_ plugin's `extra_definitions` language files.  If your site runs on Zen Cart 1.5.8a, 2.0.0 or 2.0.1, you can safely replace the file with its changed version.
+This file, updated in the release _following_ Zen Cart 2.0.1 via [this PR](https://github.com/zencart/zencart/pull/6493) enables storefront overrides of an _encapsulated_ plugin's `extra_definitions` language files.  If your site runs on Zen Cart 1.5.8a, 2.0.0 or 2.0.1, you can safely replace the file with its [changed version](https://raw.githubusercontent.com/zencart/zencart/master/includes/classes/ResourceLoaders/CatalogArraysLanguageLoader.php).
+
+#### `/includes/classes/PluginSupport/ScriptedInstaller.php`
+This file, updated in the release _following_ Zen Cart 2.0.1 via [this PR](https://github.com/zencart/zencart/pull/6498) correctly supplies an _encapsulated_ plugin its currently-installed version on any upgrade. While not required for the initial version of POSM's encapsulated version, it'll be required for any future upgrade. If your site runs on Zen Cart 1.5.8a, 2.0.0 or 2.0.1, you can safely replace the file with its [changed version](https://raw.githubusercontent.com/zencart/zencart/master/includes/classes/PluginSupport/ScriptedInstaller.php).
