@@ -4,7 +4,7 @@ Once the plugin has been initially installed:
     1.  [products_options_stock](#products_options_stock) — provides the mapping of a product and attribute-combination to that attribute-combination's stock-level and (optional) model/SKU number.
     2.  [products_options_stock_attributes](#products_options_stock_attributes) — contains the detailed attribute-combinations being managed.
     3.  [products_options_stock_names](#products_options_stock_names) — contains the out-of-stock labels used by the plugin.
-2.  Configuration settings are created for the plugin, accessible via [Configuration :: Options' Stock Manager](../Admin-Configuration).
+2.  Configuration settings are created for the plugin, accessible via [Configuration :: Options' Stock Manager](https://github.com/lat9/options_stock_support/wiki/Admin-Configuration).
 3.  Admin pages are registered for the plugin's admin additions:
     1.  Catalog :: Manage Options' Stock
     2.  Catalog :: Options' Stock — View All
