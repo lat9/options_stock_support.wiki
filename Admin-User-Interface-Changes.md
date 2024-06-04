@@ -21,7 +21,7 @@ Once you've configured your products' options' stock information, the admin-leve
 
 This tool allows you to define and manage options-specific stock for the products in your store that have defined attributes. On first entry, the screen looks similar to:
 
-![Initial screen for Manage Options' Stock tool](https://github.com/lat9/options_stock_support/assets/2685585/19cfc47a-3472-482f-bc55-c28c0f165a25)
+![Initial screen for Manage Options' Stock tool](https://github.com/lat9/options_stock_support/assets/2685585/ec7c674b-1f71-4be7-8a4c-066aaf175a69)
 
 There's a lot going on on this page, here's a breakdown:
 
@@ -45,7 +45,7 @@ There's a lot going on on this page, here's a breakdown:
 
 Here's what the screen looks like when displaying the same product, but with some options-stock combinations configured:
 
-![Product with options-stock configured](https://github.com/lat9/options_stock_support/assets/2685585/bb88a682-818b-487c-bb10-af1b16a40ade)
+![Product with options-stock configured](https://github.com/lat9/options_stock_support/assets/2685585/a5fc9f88-f0b6-4055-8f59-664a7438a483)
 
 Once the product has options' stock to manage, you can enter the _Model/SKU_ for each option-combination; starting with v2.1.4 of _POSM_, the base product's Model/SKU is displayed as a reference in the button rows. You can have different out-of-stock labels (and/or associated dates) for each combination. The **Back-in-Stock Date** input displays _only_ if the associated **Out-of-Stock Label** contains the date-insertion tag **[date]**.
 
